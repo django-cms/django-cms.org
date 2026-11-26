@@ -660,6 +660,5 @@ if not DEBUG:
 
     sentry_sdk.init(
         dsn="https://f8c524803172e25fffe7e04be0e9fdc5@o4511032249155584.ingest.de.sentry.io/4511032253415504",
-        send_default_pii=True,
         before_send=before_send,
     )
