@@ -22,4 +22,4 @@ COPY --from=build /app/backend/static/js /app/backend/static/js
 
 RUN python manage.py collectstatic --noinput
 
-CMD uwsgi --http=0.0.0.0:80 --module=backend.wsgi --enable-threads
+CMD uwsgi --http=0.0.0.0:80 --module=backend.wsgi --enable-threads --disable-write-exception
